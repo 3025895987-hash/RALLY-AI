@@ -1,0 +1,11 @@
+# Python 3.13 server. Install torch separately for CPU or GPU inference.
+fastapi==0.168.1
+uvicorn==0.58.0
+python-multipart==0.0.34
+pydantic==2.14.4
+starlette==1.10.0
+numpy==2.5.1
+opencv-python==5.0.0.93
+pillow==13.0.0
+httpx==0.29.0
+pytest==9.2.0
